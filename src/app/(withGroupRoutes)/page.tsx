@@ -1,10 +1,11 @@
 import Landing from "@/src/components/modules/Home/landing";
-import RecentItems from "@/src/components/modules/Home/recentItems";
+import RecentItems from "@/src/components/modules/Home/recentItems"; 
 
 export default function Home() {
   return (
-    <div className="h-screen bg-[url('/glass.jpg')]">
-      <h1>Found X</h1>
-    </div>
+    <>
+    <Landing />
+    <RecentItems />
+    </>
   );
 }
