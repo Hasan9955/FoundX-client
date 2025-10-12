@@ -9,6 +9,7 @@ async function RecentItems() {
 
   const data = await apiServices.getRecentItems();
   console.log("data", data); 
+  
 
   return (
     <Container>
@@ -19,7 +20,20 @@ async function RecentItems() {
         </p>
       </div>
       <div className="my-8 grid justify-center gap-10 sm:grid-cols-1 md:grid-cols-4">
-        <h1>Recent posts</h1>
+        {
+          data?.data?.map((item: any) => (
+            <div key={item._id} className="card w-80 bg-base-100 shadow-xl">
+              <figure><img src={item.images[0]} alt="Shoes" /></figure>
+              <div className="card-body">
+                <h2 className="card-title">{item.title}</h2>
+                <p>{item.description}</p>
+                <div className="card-actions justify-end">
+                  <button className="btn btn-primary">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          ))
+        }
       </div>
       <div className="flex justify-center">
         <Button className="rounded-md bg-default-900 text-default" size="md">
