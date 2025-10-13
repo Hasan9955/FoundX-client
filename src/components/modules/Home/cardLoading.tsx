@@ -9,4 +9,4 @@ function CardLoading() {
 }
 
 
-export default CardLoading;
+export default CardLoading;  

@@ -16,6 +16,10 @@ export const siteConfig = {
       label: "Found Items",
       href: "/found-items",
     },
+    {
+      label: "With Parallel Routes",
+      href: "/parallel",
+    },
   ],
   navMenuItems: [
     {
@@ -29,6 +33,10 @@ export const siteConfig = {
     {
       label: "Found Items",
       href: "/found-items",
+    },
+    {
+      label: "With Parallel Routes",
+      href: "/parallel",
     },
   ], 
 };
