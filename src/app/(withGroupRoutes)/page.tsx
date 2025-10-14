@@ -1,4 +1,7 @@
-import CardLoading from "@/src/components/modules/Home/cardLoading";
+export const revalidate = 3600;
+
+
+import CardLoading from "@/src/components/modules/Home/loading";
 import Landing from "@/src/components/modules/Home/landing";
 import RecentItems from "@/src/components/modules/Home/recentItems";
 import { ErrorBoundary } from "next/dist/client/components/error-boundary";
@@ -11,6 +14,7 @@ export default function Home() {
       <Suspense fallback={
         <CardLoading />
       }>
+        
         <RecentItems />
       </Suspense>
       <Landing />

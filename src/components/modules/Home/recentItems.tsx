@@ -2,6 +2,8 @@ import { Button } from "@heroui/button";
 import Container from "../../UI/Container";
 import Link from "next/link";
 import { apiServices } from "@/src/services";
+import Card from "./itemCard";
+import IPost from "@/src/app/interface/Post";
 
 
 
@@ -21,17 +23,8 @@ async function RecentItems() {
       </div>
       <div className="my-8 grid justify-center gap-10 sm:grid-cols-1 md:grid-cols-4">
         {
-          data?.data?.map((item: any) => (
-            <div key={item._id} className="card w-80 bg-base-100 shadow-xl">
-              <figure><img src={item.images[0]} alt="Shoes" /></figure>
-              <div className="card-body">
-                <h2 className="card-title">{item.title}</h2>
-                <p>{item.description}</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-primary">Buy Now</button>
-                </div>
-              </div>
-            </div>
+          data?.data?.map((item: IPost) => (
+            <Card key={item._id} post={item}></Card> 
           ))
         }
       </div>
